@@ -374,7 +374,7 @@
 			<isInert>true</isInert>
 			<repairable>false</repairable>
 			<claimable>true</claimable>
-			<canBuildNonEdificesUnder>false</canBuildNonEdificesUnder>
+			<canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
 			<deconstructible>true</deconstructible>
 			<isTargetable>true</isTargetable>
 			<supportsWallAttachments>true</supportsWallAttachments>
@@ -893,7 +893,6 @@
 		</building>
 		<pathCost>42</pathCost>
 		<blockWind>false</blockWind>
-
 		<receivesSignals>true</receivesSignals>
 		<tickerType>Normal</tickerType>
 		<comps>
